@@ -1,0 +1,41 @@
+{
+  "count": 3,
+  "listings": [
+    {
+      "address": "257A Wick Road, London, E9 5DG",
+      "postcode": "E9 5DG",
+      "price": "*Guide | £175,000+(plus fees)",
+      "plus_fees": true,
+      "url": "https://online.auctionhouse.co.uk/lot/redirect/330354",
+      "rating_percentage": 70.2,
+      "rating_ratio": "351/500",
+      "rating_error": null,
+      "no_of_images": 5,
+      "inferred_floor_plan": "image_5.jpg"
+    },
+    {
+      "address": "158. Braemar Avenue, London, NW10 0DS",
+      "postcode": "NW10 0DS",
+      "price": "*Guide | £150,000 - £180,000(plus fees)",
+      "plus_fees": true,
+      "url": "https://online.auctionhouse.co.uk/lot/redirect/329027",
+      "rating_percentage": 66.2,
+      "rating_ratio": "309/467",
+      "rating_error": null,
+      "no_of_images": 21,
+      "inferred_floor_plan": "image_3.jpg"
+    },
+    {
+      "address": "158A. Braemar Avenue, London, NW10 0DS",
+      "postcode": "NW10 0DS",
+      "price": "*Guide | £150,000 - £180,000(plus fees)",
+      "plus_fees": true,
+      "url": "https://online.auctionhouse.co.uk/lot/redirect/329025",
+      "rating_percentage": 66.2,
+      "rating_ratio": "309/467",
+      "rating_error": null,
+      "no_of_images": 15,
+      "inferred_floor_plan": "image_2.jpg"
+    }
+  ]
+}
